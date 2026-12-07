@@ -780,6 +780,71 @@ a { color: inherit; text-decoration: none; }
 }
 
 /* Manifesto */
+/* Our Roots */
+.roots { padding: 100px 0 110px; }
+.roots-head {
+  max-width: 740px;
+  margin: 0 auto 40px;
+  text-align: center;
+}
+.roots-head h2 {
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: clamp(1.9rem, 4vw, 2.8rem);
+  margin: 6px 0 16px;
+  line-height: 1.08;
+}
+.roots-lead {
+  color: rgba(22,21,15,0.65);
+  font-size: 1.05rem;
+  line-height: 1.6;
+  margin: 0;
+}
+.roots-body {
+  max-width: 660px;
+  margin: 0 auto;
+}
+.roots-body p {
+  color: rgba(22,21,15,0.78);
+  line-height: 1.7;
+  font-size: 1rem;
+  margin: 0 0 16px;
+}
+.roots-body p:last-child { margin-bottom: 0; }
+.roots-facts {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+  max-width: 780px;
+  margin: 44px auto 0;
+}
+.roots-fact {
+  border: var(--border-w) solid var(--ink);
+  border-radius: var(--radius);
+  background: var(--cream);
+  box-shadow: 6px 6px 0 var(--ink);
+  padding: 20px 18px;
+  text-align: center;
+}
+.roots-fact-label {
+  font-family: var(--font-mono);
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  font-size: 0.66rem;
+  font-weight: 700;
+  color: rgba(22,21,15,0.5);
+  margin: 0 0 8px;
+}
+.roots-fact-value {
+  font-family: var(--font-heading);
+  font-weight: 800;
+  font-size: 1.02rem;
+  margin: 0;
+}
+@media (max-width: 640px) {
+  .roots-facts { grid-template-columns: 1fr; }
+}
+
 .manifesto {
   background: var(--ink);
   color: var(--cream);
